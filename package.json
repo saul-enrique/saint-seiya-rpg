@@ -1,0 +1,27 @@
+{
+  "name": "saint-seiya-rpg",
+  "version": "1.0.0",
+  "description": "Este es un juego de rol (RPG) por turnos basado en el universo de Saint Seiya.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saul-enrique/saint-seiya-rpg.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/saul-enrique/saint-seiya-rpg/issues"
+  },
+  "homepage": "https://github.com/saul-enrique/saint-seiya-rpg#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
